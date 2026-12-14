@@ -5,3 +5,10 @@
 #A saída consiste de uma linha contendo a média inteira dos valores A e B
 #Restrições
 #Os inteiros fornecidos não terão valor absoluto maior que 1000.
+# Lendo a entrada do exercício
+A = int(input())
+B = int(input())
+
+# Seu código vai aqui
+M = int((A+B)/2)
+print(M)
