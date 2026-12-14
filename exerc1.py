@@ -6,3 +6,11 @@
 #A saída consiste de uma linha contendo o resultado da expressão (A+B)
 #Restrições
 #Os inteiros fornecidos não terão valor absoluto maior que 1000.
+
+#Resposta
+A = int(input())
+B = int(input())
+
+# Seu código vai aqui
+S = A + B
+print(S)
